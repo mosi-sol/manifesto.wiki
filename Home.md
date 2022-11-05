@@ -1,1 +1,1 @@
-Welcome to the manifesto wiki!
+Welcome to the democracy-manifesto wiki!
