@@ -1,4 +1,4 @@
-The story of a 12-year-old child who told the Manifesto of the Revolution.
+## The story of a 12-year-old child who told the Manifesto of the Revolution.
 
 Father: If people put it in artificial sleep capsules and after 5000 years the first person you are smart Come on what are you doing؟
 
@@ -29,11 +29,13 @@ Child: Baba Joon you Conditionalizing and telling the burnt generation, your pre
 
 
 
+***
 
 
-The conversation was between Mau-S-y and his 12-year-old daughter.
 
-That we have been out of the cities for a few months now and we have talked and taught and trained and trained every help we could, just to ask for this good generation, "in the words of Manuk Khodabashian: It is a stylish generation of Pasargadi.
+### The conversation was between Mau-S-y and his 12-year-old daughter.
+
+That we have been out of the cities for a few months now and we have talked and taught and trained and trained every help we could, just to ask for this good generation, "**in the words of Manuk Khodabashian: It is a stylish generation of Pasargadi**".
 
 Now Prince Reza Pahlavi has publicly stated that he will help until the day of the referendum, but that the old men and women who are throwing stones are still on the way.
 
@@ -41,6 +43,6 @@ I personally declare: I am fighting for Iran and the stylish generation of Pasar
 
 
 
-This page is stored in the blockchain, for non-censorship. [here](https://ipfs.io/ipfs/QmY1XMV4L7g4d9NNV2KnJWNHAkxzT2pZS8aumZmgxj9Fwq/) 
+__This page is stored in the blockchain, for non-censorship. [here](https://ipfs.io/ipfs/QmY1XMV4L7g4d9NNV2KnJWNHAkxzT2pZS8aumZmgxj9Fwq/) 
 
-Manifesto of the Revolution in the Language of Children, Adolescents and Youth of Iran Earth.
+__Manifesto of the Revolution in the Language of Children, Adolescents and Youth of Iran Earth.
