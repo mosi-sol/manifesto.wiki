@@ -124,3 +124,82 @@ REPRESENTATIVES   VICE PRESIDENT|
 ```
 
 ## King present the people requests
+The costs is low when the king be in a freedom.
+
+```
+               LEGISLATIVE BRANCH
+            /                      \
+  HOUSE OF REPRESENTATIVES      SENATE
+           \                      /
+            \                    /
+             \                  /
+              \                /
+               \              /
+                \            /
+                 \          /
+                  \        /
+                   \      /
+                    \    /
+                     \  /
+               EXECUTIVE BRANCH
+                  |  |
+               PRESIDENT
+               /      \
+              /        \
+             /          \
+            /            \
+           /              \
+     VICE PRESIDENT      CABINET
+           \              /
+            \            /
+             \          /
+              \        /
+               \      /
+                \    /
+                 \  /
+              JUDICIAL BRANCH
+                  |  |
+             SUPREME COURT
+                  |  |
+              LOWER COURTS
+```
+
+```
+              LEGISLATIVE BRANCH
+           /                      \
+  HOUSE OF REPRESENTATIVES      SENATE
+           \                      /
+            \                    /
+             \                  /
+              \                /
+               \              /
+                \            /
+                 \          /
+                  \        /
+                   \      /
+                    \    /
+                     \  /
+               EXECUTIVE BRANCH
+                  |  |
+                 KING
+                  |  |
+               PRESIDENT
+               /      \
+              /        \
+             /          \
+            /            \
+           /              \
+     VICE PRESIDENT      CABINET
+           \              /
+            \            /
+             \          /
+              \        /
+               \      /
+                \    /
+                 \  /
+             JUDICIAL BRANCH
+                  |  |
+              SUPREME COURT
+                  |  |
+              LOWER COURTS
+```
