@@ -6,7 +6,7 @@ In a direct democracy, citizens have a direct and active role in making decision
 
 In a representative democracy, citizens elect representatives to make decisions and govern on their behalf. This means that citizens do not vote directly on laws and policies, but instead elect officials to represent their interests and make decisions on their behalf. Representative democracy is the most common form of democracy in the world today, and is used in countries such as the United States, Canada, and the United Kingdom.
 
-**Comparison**
+### Comparison
 
 - **Decision-making process**: In direct democracy, citizens have a direct and active role in making decisions, while in representative democracy, citizens elect representatives to make decisions on their behalf.
 
@@ -26,6 +26,7 @@ But the political men not tell you the truth if the king symbol not exist.
 ***
 
 ## Republic System
+```
                JUDICIAL BRANCH\
                       |\
             +---------------+\
@@ -39,12 +40,14 @@ REPRESENTATIVES   VICE PRESIDENT|\
                                 |\
                          +------+------+\
                          |             |\
-                     SUPREME COURT  LOWER COURTS\
+                     SUPREME COURT  LOWER COURTS
+```
 
 
 ***
 
 ## Kingdom System
+```
               JUDICIAL BRANCH\
                       |\
             +---------------+\
@@ -58,4 +61,5 @@ REPRESENTATIVES   VICE PRESIDENT|\
                                 |\
                          +------+------+\
                          |             |\
-                     SUPREME COURT  LOWER COURTS\
+                     SUPREME COURT  LOWER COURTS
+```
