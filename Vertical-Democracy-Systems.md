@@ -63,3 +63,62 @@ REPRESENTATIVES   VICE PRESIDENT|
                          |             |
                      SUPREME COURT  LOWER COURTS
 ```
+
+---
+
+```
+         LEGISLATIVE BRANCH
+                  |
+    HOUSE OF REPRESENTATIVES
+                  |
+                 SENATE
+                  |
+                  |
+               EXECUTIVE BRANCH
+                  |
+               PRESIDENT
+                  |
+          +-------+-------+
+          |               |
+     VICE PRESIDENT   CABINET
+          |               |
+          |               |
+          |               |
+          |               |
+          |               |
+     JUDICIAL BRANCH      |
+          |               |
+          |         SUPREME COURT
+          |               |
+          |         LOWER COURTS
+```
+
+```
+         LEGISLATIVE BRANCH
+                  |
+    HOUSE OF REPRESENTATIVES
+                  |
+                 SENATE
+                  |
+                  |
+               EXECUTIVE BRANCH
+                  |
+                  |
+                 KING
+                  |
+               PRESIDENT
+                  |
+          +-------+-------+
+          |               |
+     VICE PRESIDENT   CABINET
+          |               |
+          |               |
+          |               |
+          |               |
+          |               |
+     JUDICIAL BRANCH      |
+          |               |
+          |         SUPREME COURT
+          |               |
+          |         LOWER COURTS
+```
