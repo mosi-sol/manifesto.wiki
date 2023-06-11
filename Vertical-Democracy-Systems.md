@@ -27,19 +27,19 @@ But the political men not tell you the truth if the king symbol not exist.
 
 ## Republic System
 ```
-               JUDICIAL BRANCH\
-                      |\
-            +---------------+\
-            |               |\
-   LEGISLATIVE BRANCH  EXECUTIVE BRANCH\
-            |               |\
-  +---------+---------+---------+\
-  |         |         |         |\
-HOUSE OF SENATE  PRESIDENT   CABINET\
-REPRESENTATIVES   VICE PRESIDENT|\
-                                |\
-                         +------+------+\
-                         |             |\
+               JUDICIAL BRANCH
+                      |
+            +---------------+
+            |               |
+   LEGISLATIVE BRANCH  EXECUTIVE BRANCH
+            |               |
+  +---------+---------+---------+
+  |         |         |         |
+HOUSE OF SENATE  PRESIDENT   CABINET
+REPRESENTATIVES   VICE PRESIDENT|
+                                |
+                         +------+------+
+                         |             |
                      SUPREME COURT  LOWER COURTS
 ```
 
@@ -48,18 +48,18 @@ REPRESENTATIVES   VICE PRESIDENT|\
 
 ## Kingdom System
 ```
-              JUDICIAL BRANCH\
-                      |\
-            +---------------+\
-            |               |\
-   LEGISLATIVE BRANCH  EXECUTIVE BRANCH\
-            |               |\
-  +---------+---------+---------+\
-  |         |         |         |\
-HOUSE OF SENATE      KING  PRESIDENT\
-REPRESENTATIVES   VICE PRESIDENT|\
-                                |\
-                         +------+------+\
-                         |             |\
+              JUDICIAL BRANCH
+                      |
+            +---------------+
+            |               |
+   LEGISLATIVE BRANCH  EXECUTIVE BRANCH
+            |               |
+  +---------+---------+---------+
+  |         |         |         |
+HOUSE OF SENATE      KING  PRESIDENT
+REPRESENTATIVES   VICE PRESIDENT|
+                                |
+                         +------+------+
+                         |             |
                      SUPREME COURT  LOWER COURTS
 ```
