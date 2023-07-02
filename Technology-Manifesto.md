@@ -30,3 +30,23 @@ As a nation, we believe that technology and social progress are the keys to our 
 
 _Manifesto for a Technology-Focused and Socially Progressive Middle Eastern Country_
 
+
+***
+
+## Common Idea
+To grow the country, we must focus on creating opportunities for **economic growth** and attracting foreign investment:
+
+1. **Create a business-friendly environment**: We will create policies and regulations that promote entrepreneurship and make it easier for businesses to operate. This will include simplifying the process of starting a business, reducing bureaucratic red tape, and providing incentives for businesses to invest in the country.
+
+2. **Develop infrastructure**: We will invest in infrastructure development to create a more efficient and connected economy. This will include building new transportation networks, expanding access to high-speed internet, and investing in renewable energy.
+
+3. **Promote tourism**: We will promote the country's unique cultural heritage and natural beauty to attract tourists. This will include developing tourist attractions, improving the quality of accommodation and services, and creating marketing campaigns that highlight the country's strengths.
+
+4. **Attract foreign investment**: We will create a welcoming environment for foreign investors by providing tax breaks, simplifying the process of setting up a business, and providing incentives for businesses to invest in the country. This will help create jobs and stimulate economic growth.
+
+By focusing on these initiatives, we can create a dynamic and growing economy that benefits all members of society.
+
+
+***
+
+_This is just example, not a party manifesto or any political advice._
