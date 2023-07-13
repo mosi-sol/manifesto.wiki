@@ -33,6 +33,8 @@ Despite these criticisms, technocracy remains a popular political philosophy. Te
 
 ---
 
+A hybrid model to advance goals at the national level using both:
+
 Techno aristocrats and technocrats can bring new ideas and innovation to society. They can also help to improve the efficiency and effectiveness of government and businesses.
 
 Here is a model for building a successful combined techno aristocrat with technocrat:
