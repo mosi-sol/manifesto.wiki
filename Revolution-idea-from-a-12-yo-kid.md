@@ -33,7 +33,7 @@ Child: Baba Joon you Conditionalizing and telling the burnt generation, your pre
 
 
 
-### The conversation was between a father and his 12-year-old daughter.
+### The conversation was between a father and the kid 12-year-old "daughter".
 
 That we have been out of the cities for a few months now and we have talked and taught and trained and trained every help we could, just to ask for this good generation, "**in the words of Manuk Khodabashian: It is a stylish generation of Pasargadi**".
 
